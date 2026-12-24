@@ -418,4 +418,24 @@ dc62999 chore: bump version to next patch after publishing 0.3.17
 - Merge main into release branch
 - Bump version to next patch after publishing 1.0.2
 
-**Full Changelog**: https://github.com/microsphere-projects/microsphere-build/compare/1.0.2...1.0.3
+**Full Changelog**: https://github.com/microsphere-projects/microsphere-build/compare/1.0.2...1.0.3## v1.1.0
+
+# Release Notes — v1.1.0
+
+## Dependency Updates
+- Bump `maven-source-plugin` from 3.4.0 to 3.5.0
+- Bump `maven-surefire-plugin` from 3.6.1 to 3.7.0
+- Bump `maven-failsafe-plugin` from 3.6.1 to 3.7.0
+- Bump `build-helper-maven-plugin` from 3.8.0 to 3.9.0
+- Bump `flatten-maven-plugin` from 1.10.0 to 1.10.1
+- Bump `checkstyle` from 14.4.0 to 14.5.0
+
+## Documentations
+- Sync plugin versions in `README.md` with `pom.xml`
+
+## Other Changes
+- Merge `main` into `release` branch
+- Merge `release` into `main`
+- Bump version to next patch after publishing 1.0.3
+
+**Full Changelog**: https://github.com/microsphere-projects/microsphere-build/compare/1.0.3...1.1.0
