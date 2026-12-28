@@ -90,7 +90,7 @@ Microsphere Build supports the Maven project building on Java TLS versions:
 
 ##### Maven Profile `docs` Plugins
 
-- [Asciidoctor Maven Plugin](https://github.com/asciidoctor/asciidoctor-maven-plugin) (3.2.0)
+- [Asciidoctor Maven Plugin](https://github.com/asciidoctor/asciidoctor-maven-plugin) (3.3.0)
 - [Docbkx Maven Plugin](https://github.com/mimil/docbkx-tools) (2.0.17)
 - [Build Helper Maven Plugin](https://www.mojohaus.org/build-helper-maven-plugin/) (3.9.0)
 
