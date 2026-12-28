@@ -438,4 +438,17 @@ dc62999 chore: bump version to next patch after publishing 0.3.17
 - Merge `release` into `main`
 - Bump version to next patch after publishing 1.0.3
 
-**Full Changelog**: https://github.com/microsphere-projects/microsphere-build/compare/1.0.3...1.1.0
+**Full Changelog**: https://github.com/microsphere-projects/microsphere-build/compare/1.0.3...1.1.0## v1.1.1
+
+## Dependency Updates
+- Bump `maven-enforcer-plugin` from 3.7.0 to 3.8.0
+- Bump `asciidoctor-maven-plugin` from 3.2.0 to 3.3.0
+- Bump `maven-wrapper` from 3.3.4 to 3.4.0
+
+## Documentations
+- Sync plugin versions in `README.md` from `pom.xml`
+
+## Other Changes
+- Version bump to next patch after publishing 1.1.0
+
+**Full Changelog**: https://github.com/microsphere-projects/microsphere-build/compare/1.1.0...1.1.1
