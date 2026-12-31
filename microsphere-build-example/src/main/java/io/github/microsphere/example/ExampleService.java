@@ -16,6 +16,8 @@
  */
 package io.github.microsphere.example;
 
+import static java.lang.System.getProperty;
+
 /**
  * Example service used to exercise the build profiles and Maven plugins
  * configured in the {@code microsphere-build} parent POM.
@@ -40,7 +42,7 @@ public class ExampleService {
     /**
      * Returns a greeting message for the given name.
      *
-     * @param name the name to greet; must not be {@code null}
+     * @param name the name to greet; must not be {@code null} or empty
      * @return a greeting string
      */
     public String greet(String name) {
@@ -56,6 +58,6 @@ public class ExampleService {
      * @return Java specification version string (e.g. {@code "17"})
      */
     public String getJavaVersion() {
-        return System.getProperty("java.specification.version");
+        return getProperty("java.specification.version");
     }
 }
