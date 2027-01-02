@@ -46,7 +46,7 @@ Microsphere Build supports the Maven project building on Java TLS versions:
 
 - [Maven Compiler Plugin](https://maven.apache.org/plugins/maven-compiler-plugin/) (3.16.0)
 - [Maven Source Plugin](https://maven.apache.org/plugins/maven-source-plugin/) (3.5.0)
-- [Flatten Maven Plugin](https://www.mojohaus.org/flatten-maven-plugin/) (1.10.1)
+- [Flatten Maven Plugin](https://www.mojohaus.org/flatten-maven-plugin/) (1.10.2)
 
 #### Profile-Specific Plugins
 
